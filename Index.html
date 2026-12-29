@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Norskkids</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f6ff;
+  color: #18243a;
+}
+header {
+  background: white;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: #2674e8;
+}
+button {
+  border: 0;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: bold;
+}
+.hero {
+  padding: 50px 7%;
+  background: #2674e8;
+  color: white;
+}
+.hero h1 {
+  font-size: 42px;
+}
+.hero p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.create {
+  background: white;
+  color: #2674e8;
+}
+main {
+  padding: 25px;
+}
+.games {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+.game {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+}
+.art {
+  height: 120px;
+  display: grid;
+  place-items: center;
+  font-size: 55px;
+}
+.game h3 {
+  margin: 12px;
+}
+.game p {
+  margin: 12px;
+  color: #64748b;
+}
+.tag {
+  display: inline-block;
+  margin: 10px;
+  padding: 6px 12px;
+  background: #eaf2ff;
+  color: #2674e8;
+  border-radius: 20px;
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">🇳🇴 Norskkids</div>
+<button>Logg inn</button>
+</header>
+<section class="hero">
+<h1>Din verden. Dine spill.</h1>
+<p>Lag spill. Spill sammen. Ha det gøy!</p>
+</section>
+<main>
+<h2>⭐ Populære spill</h2>
+<div class="games">
+<div class="game">
+<div class="art">🏎️</div>
+<h3>Snow Rally</h3>
+<p>Kjør gjennom snødekte fjell!</p>
+<span class="tag">Racing</span>
+</div>
+</div>
+</main>
+<footer>Norskkids 🇳🇴</footer>
+</body>
+</html>
