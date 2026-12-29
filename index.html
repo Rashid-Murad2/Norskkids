@@ -106,5 +106,19 @@ main {
 </div>
 </main>
 <footer>Norskkids 🇳🇴</footer>
+  <div id="loginBox" style="display:none;">
+  <h2>Logg inn</h2>
+  <p>Velkommen til Norskkids!</p>
+  <button onclick="closeLogin()">Lukk</button>
+</div>
+  <script>
+function showLogin() {
+  document.getElementById("loginBox").style.display = "block";
+}
+
+function closeLogin() {
+  document.getElementById("loginBox").style.display = "none";
+}
+</script>
 </body>
 </html>
